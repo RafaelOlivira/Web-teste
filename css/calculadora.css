@@ -1,0 +1,45 @@
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+.calculadora{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 300px;
+    border: 1px solid black;
+    border-radius: 6px;
+    padding: 30px;
+    
+}
+
+.calculadora input{
+    padding: 5px;
+}
+
+.calculadora button{
+    cursor: pointer;
+    border: 1px solid black;
+    border-radius: 3px;
+    padding: 10px;
+    background-color: rgb(161, 247, 247);
+}
+.calculadora button:hover{
+    transform: scale(1);
+    background-color: rgb(112, 247, 247);
+}
+
+.resultado{
+    display: flex;
+    justify-content: center;
+    font-size: 30px;
+    border: 1px solid black;
+    border-radius: 3px;
+    padding: 10px;
+
+}
